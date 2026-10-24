@@ -24,7 +24,8 @@ public class DigitSum {
         String str = n + "";
         int result = 0;
         for (char c : str.toCharArray()) {
-            result += c;
+            int num = Character.getNumericValue(c);
+            result += num;
         }
         return result;
     }
