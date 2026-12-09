@@ -31,7 +31,6 @@ class FirstLettersTest {
     }
 
     @Test
-    void twoWords() {
-        assertEquals("GM", FirstLetters.firstLetters("Good Morning"));
+    void twoWords() { assertEquals("GM", FirstLetters.firstLetters("Good Morning"));
     }
 }

@@ -109,6 +109,12 @@ public class NumberTriangle {
     //       value of wherever you ended up. An empty path means "stay here".
     //       Hint: String#charAt(int) and String#length() are all you need for the
     //       iterative version; a recursive version can use String#substring(1).
+    if(this.isLeaf()){
+      return root;
+    }
+    else {
+      retrieve(path.substring(1));
+    }
     return 0;
   }
 
@@ -180,7 +186,7 @@ public class NumberTriangle {
       // Remove this line when you are done; it is here so that the starter code
       // prints the contents of the file when you run it.
       System.out.println(line);
-
+      String[] parts = line.split(' ');
       // TODO: process the line. Splitting it on spaces gives you the numbers in
       //       this row; make a NumberTriangle for each one, then wire this row up
       //       as the children of the previous row. Remember the aliasing: the

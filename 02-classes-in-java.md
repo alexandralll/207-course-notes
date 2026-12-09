@@ -118,7 +118,6 @@ several steps happen in a specific order:
    we'll talk more about this in the next chapter about relationships between classes.
     
 This order ensures that all inherited and declared fields are properly
-initialized before your constructor logic runs.
 
 > This is similar to Python, but differs in that steps 2 and 3 don't take place in Python — the call to
 > `__init__`, which is equivalent to step 4, takes care of initializing all instance attributes.
